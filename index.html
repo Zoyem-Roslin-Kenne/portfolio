@@ -752,26 +752,74 @@
         // --- 0. DICTIONNAIRE DE PROJETS DÉTAILLÉS ---
         const projectDetails = {
             "App Web Gestion Décodeur": `
-                <strong>Description :</strong> Gestion complète de décodeurs TV pour une entreprise.<br>
-                <strong>Architecture :</strong> Backend robuste en C#, API intermédiaire Node.js et Frontend React.<br>
-                <strong>Détails :</strong> Ce projet permet le suivi des stocks, l'attribution aux clients et la gestion des pannes.
+                <strong>Description :</strong> Application web complète pour la gestion de matériel (décodeurs) destinée à une PME du secteur audiovisuel.<br>
+                <strong>Rôle :</strong> Développement backend et intégration API, conception des endpoints et sécurité des accès.<br>
+                <strong>Technologies :</strong> C#, Node.js, REST, React, SQL.<br>
+                <strong>Résultats :</strong> Simplification du workflow d'attribution et réduction des délais de traitement des incidents de ~30%.
             `,
             "Logiciel Location Bus": `
-                <strong>Description :</strong> Application de gestion de flotte de bus.<br>
-                <strong>Technique :</strong> Développé en C# avec Windows Forms.<br>
-                <strong>Particularité :</strong> Utilisation de JSON pour sauvegarder les données localement sans base de données lourde.
+                <strong>Description :</strong> Logiciel de gestion d'une flotte de véhicules pour la réservation, le planning et la maintenance.<br>
+                <strong>Rôle :</strong> Architecture applicative et implémentation de la persistance locale (JSON).<br>
+                <strong>Technologies :</strong> C#, Windows Forms, JSON.<br>
+                <strong>Particularités :</strong> Interface orientée productivité, export CSV des rapports d'activité.
             `,
             "Client/Serveur Socket C#": `
-                <strong>Description :</strong> Système de chat et d'échange de fichiers en temps réel.<br>
-                <strong>Technique :</strong> Utilisation des Sockets TCP/IP et gestion du multi-threading pour gérer plusieurs clients simultanément.
+                <strong>Description :</strong> Prototype de communication temps réel (chat + transfert de fichiers) avec gestion multi-clients.<br>
+                <strong>Rôle :</strong> Conception du protocole applicatif, gestion des threads et robustesse réseau.<br>
+                <strong>Technologies :</strong> C#, Sockets TCP/IP, threading, tests de montée en charge.
+            `,
+            "Système RMI Java": `
+                <strong>Description :</strong> Plateforme distribuée illustrant l'utilisation de Remote Method Invocation pour appels distants sécurisés.<br>
+                <strong>Rôle :</strong> Conception des interfaces distantes et gestion des exceptions réseau et sérialisation.<br>
+                <strong>Technologies :</strong> Java RMI, XML, gestion des sessions.
+            `,
+            "Validateur d'Automates": `
+                <strong>Description :</strong> Outil pédagogique de validation de chaînes par automates finis déterministes et non-déterministes.<br>
+                <strong>Rôle :</strong> Implémentation des algorithmes de construction d'automates et visualisation des étapes de validation.<br>
+                <strong>Technologies :</strong> C#; focus sur algorithmique et tests unitaires.
             `,
             "Labo Hardening Linux": `
-                <strong>Objectif :</strong> Sécurisation complète d'un serveur Ubuntu.<br>
-                <strong>Actions :</strong> Configuration SSH (clés, port), Pare-feu UFW, Fail2Ban et gestion stricte des droits utilisateurs.
+                <strong>Objectif :</strong> Mise en place de mesures de sécurisation d'une VM Linux pour diminuer la surface d'attaque.<br>
+                <strong>Actions réalisées :</strong> Configuration SSH (auth par clé), durcissement des services, pare-feu UFW, Fail2Ban, gestion d'utilisateurs, audits de permissions.<br>
+                <strong>Bénéfice :</strong> Amélioration mesurable de la posture de sécurité et procédure de remise en état documentée.
             `,
             "Analyse Wireshark": `
-                <strong>Contexte :</strong> Analyse de trafic réseau suspect pour identifier une intrusion.<br>
-                <strong>Outils :</strong> Wireshark, filtres avancés, reconstruction de flux TCP.
+                <strong>Contexte :</strong> Enquête réseau sur trafic suspect détecté par IDS; objectif retrouver vecteur et payload.<br>
+                <strong>Actions :</strong> Capture PCAP, filtrage avancé, reconstruction de sessions, extraction d'artefacts pour analyse forensique.<br>
+                <strong>Outils :</strong> Wireshark, tshark, scripts d'automatisation.
+            `,
+            "Déploiement Cloud": `
+                <strong>Description :</strong> Architecture et déploiement d'applications web sur AWS &amp; Azure avec meilleures pratiques de sécurité et CI/CD.<br>
+                <strong>Rôle :</strong> Mise en place de pipelines, gestion des secrets, automatisation des déploiements et surveillance.
+                <strong>Technologies :</strong> Docker, GitHub Actions, Terraform (exemples), services managés cloud.
+            `,
+            "Jeu de Cartes WinForms": `
+                <strong>Description :</strong> Jeu de cartes complet développé en C# (WinForms) avec logique de parties, gestion des états et sauvegarde locale.<br>
+                <strong>Points techniques :</strong> Architecture orientée objet, gestion des événements, tests manuels et automatisés.
+            `,
+            "Game of Life (Neural)": `
+                <strong>Description :</strong> Expérimentation d'automate cellulaire contrôlé par un réseau neuronal pour explorer des règles émergentes.<br>
+                <strong>Technologies :</strong> Python, Pygame, prototypage d'IA légère.
+            `,
+            "Site Web Événementiel": `
+                <strong>Description :</strong> Site dynamique pour gestion d'événements universitaires (inscriptions, affichage, administrateur).<br>
+                <strong>Technologies :</strong> PHP, MySQL, formulaires sécurisés et gestion des sessions.
+            `,
+            // Certifications & veille
+            "Google Cybersecurity Professional": `
+                <strong>Description :</strong> Programme intensif couvrant sécurité des systèmes, détection et réponse aux incidents, et pratiques défensives.<br>
+                <strong>Compétences :</strong> Analyse de logs, réponse aux incidents, outils SIEM, scripting Python pour l'automatisation.<br>
+                <strong>Résultat :</strong> Badges de complétion et laboratoires pratiques.
+            `,
+            "Google IT Support Professional": `
+                <strong>Description :</strong> Fondamentaux du support IT : matériel, réseau, dépannage et bonnes pratiques d'opérations.
+            `,
+            "CompTIA Security+": `
+                <strong>Description :</strong> Certification attestant des connaissances en sécurité des réseaux, cryptographie, gestion des risques et conformité.
+            `,
+            "Veille Technologique Active": `
+                <strong>Pratique :</strong> Suivi régulier des CVE, bulletins de sécurité, et tests en laboratoire (EDR/XDR, honeypots).<br>
+                <strong>Objectif :</strong> Maintenir un niveau de connaissance opérationnelle sur les menaces émergentes.
             `
         };
 
